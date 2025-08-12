@@ -43,5 +43,10 @@
     "tailwindcss": "^3.4.3",
     "vite": "^5.2.0"
   },
-   "proxy": "http://localhost:4000"
+  "proxy": "http://localhost:4000",
+  "description": "\"rgb(74 222 128)\", \"rgb(219 39 119)\", \"rgb(96 165 250)\" border\r \"rgb(74 222 128)\", \"rgb(219 39 119)\", \"rgb(96 165 250)\" backgroundclr",
+  "main": "postcss.config.js",
+  "keywords": [],
+  "author": "",
+  "license": "ISC"
 }

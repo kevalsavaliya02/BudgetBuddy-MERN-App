@@ -2,7 +2,15 @@
 
 **BudgetBuddy** is a full-stack web application to help users track expenses, set budgets, and analyze spending habits.
 
-### 🚀 Features
+---
+
+## 👥 Author
+👤 Keval Savaliya
+
+GitHub: @kevalsavaliya02
+
+
+## 🚀 Features
 - Track expenses and visualize data with Chart.js
 - User authentication with Passport.js
 - GraphQL API with Apollo Server and caching
@@ -27,10 +35,16 @@
 ## 💻 Getting Started
 
 ### Prerequisites
-- Node.js, npm
+- Node.js
+- npm
 
-### Installation
+### Backend Setup
 ```bash
-git clone https://github.com/kevalsavaliya02/BudgetBuddy-MERN-App.git
-cd BudgetBuddy-MERN-App
+cd backend
 npm install
+npm start
+
+
+
+
+
